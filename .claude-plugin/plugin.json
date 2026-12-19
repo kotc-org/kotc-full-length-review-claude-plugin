@@ -1,8 +1,8 @@
 {
   "name": "kotc-full-length-review",
   "displayName": "KOTC Full-Length Review",
-  "version": "1.0.2",
-  "description": "Review KOTC-original MCAT attempts and connected study progress. All private tools use only labeled synthetic sample data for the designated reviewer account.",
+  "version": "1.1.0",
+  "description": "Review your King of the Curve MCAT full-length attempts, get clear explanations for missed questions, and build a focused study plan from your KOTC progress.",
   "author": {
     "name": "King of the Curve LLC",
     "email": "support@kingofthecurve.org",
