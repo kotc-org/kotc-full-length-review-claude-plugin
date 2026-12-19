@@ -161,7 +161,7 @@ function checkSkill(relPath) {
   const abs = join(ROOT, relPath);
   if (!check(existsSync(abs), `${relPath}: file is missing`)) return null;
   const text = readFileSync(abs, "utf8");
-  const fm = text.match(/^---\n([\s\S]*?)\n---\n/);
+  const fm = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
   if (check(fm, `${relPath}: missing YAML frontmatter`)) {
     check(new RegExp(`^name:\\s*${NAME}\\s*$`, "m").test(fm[1]), `${relPath}: frontmatter name must be ${NAME}`);
     check(/^description:\s*\S.{20,}$/m.test(fm[1]), `${relPath}: frontmatter needs a description`);
