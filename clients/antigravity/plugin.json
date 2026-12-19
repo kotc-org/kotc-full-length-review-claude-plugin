@@ -1,0 +1,17 @@
+{
+  "name": "kotc-full-length-review",
+  "displayName": "KOTC Full-Length Review",
+  "version": "1.1.0",
+  "description": "Review your King of the Curve MCAT full-length attempts, get clear explanations for missed questions, and build a focused study plan from your KOTC progress.",
+  "logo": "./assets/logo.png",
+  "suggestedPrompts": [
+    "Review my latest KOTC full-length attempt",
+    "Explain a question I missed on my last full-length",
+    "Build my study plan for this week from my KOTC progress"
+  ],
+  "author": {
+    "name": "King of the Curve LLC",
+    "url": "https://kingofthecurve.org"
+  },
+  "homepage": "https://kotc-full-length-review-347848146862.us-east1.run.app/about"
+}

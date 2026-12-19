@@ -1,0 +1,11 @@
+{
+  "name": "kotc-full-length-review",
+  "version": "1.1.0",
+  "description": "Review your King of the Curve MCAT full-length attempts, get clear explanations for missed questions, and build a focused study plan from your KOTC progress.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "kotc-full-length-review": {
+      "httpUrl": "https://kotc-full-length-review-347848146862.us-east1.run.app/mcp"
+    }
+  }
+}

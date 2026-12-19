@@ -1,0 +1,32 @@
+{
+  "name": "kotc-full-length-review",
+  "version": "1.1.0",
+  "displayName": "KOTC Full-Length Review",
+  "description": "Review your King of the Curve MCAT full-length attempts, get clear explanations for missed questions, and build a focused study plan from your KOTC progress.",
+  "author": {
+    "name": "King of the Curve LLC",
+    "email": "support@kingofthecurve.org",
+    "url": "https://kingofthecurve.org"
+  },
+  "homepage": "https://kotc-full-length-review-347848146862.us-east1.run.app/about",
+  "license": "UNLICENSED",
+  "keywords": ["MCAT", "KOTC", "full-length review", "education"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "logo": "./assets/logo.png",
+  "interface": {
+    "displayName": "KOTC Full-Length Review",
+    "shortDescription": "Review your KOTC MCAT full-length attempts and plan focused study.",
+    "developerName": "King of the Curve LLC",
+    "category": "Education",
+    "websiteURL": "https://kingofthecurve.org",
+    "privacyPolicyURL": "https://kotc-full-length-review-347848146862.us-east1.run.app/privacy",
+    "termsOfServiceURL": "https://kotc-full-length-review-347848146862.us-east1.run.app/terms",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Review my latest KOTC full-length attempt and identify my main study priorities.",
+      "Help me understand a missed question from my KOTC full-length review.",
+      "Use my KOTC progress to build a focused review plan for this week."
+    ]
+  }
+}
